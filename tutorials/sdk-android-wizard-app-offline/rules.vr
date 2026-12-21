@@ -1,0 +1,44 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What is the purpose of a defining query?
+
+###Match
+@stored-in-ims
+[ ] They specify the indexes of the entities
+[ ] They provide a way to specify which data of the OData service should be included in the offline store
+[ ] To provide permission to upload the offline store
+[ ] They control the theme of the app
+[VALIDATE_3]
+
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What does the method synchronize do?
+
+###Match
+@stored-in-ims
+[ ] Sends local changes to the OData backend, and updates the local offline store with changes from the backend
+[ ] Downloads changes from the server.  Does not upload local changes.
+[ ] Sends a notification to the appropriate user to reorder items with low stock
+[ ] Uploads changes to the backend.  Does not download changes from the server
+[VALIDATE_4]
+
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which of the following is true the first time an offline-enabled app is opened?
+
+###Match
+@stored-in-ims
+[ ] The app opens instantly
+[ ] Extra time is needed to create the offline store and populate it with data
+[ ] A network connection is required
+[ ] A network connection is not required
+[VALIDATE_1]

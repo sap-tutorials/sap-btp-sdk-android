@@ -1,0 +1,30 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which of the following actions must be taken to enable usage in an app?
+
+###Match
+@stored-in-ims
+[ ] Change the log level to Debug.
+[ ] Click Enable Usage Reporting when creating the app.
+[ ] Click OK on the consent screen.
+[ ] Turn on airplane mode.
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What does the Usage Reporting feature do?
+
+###Match
+@stored-in-ims
+[ ] It secretly records information.
+[ ] With a user's consent, it records and uploads information on how an app is being used and information about the device.
+[ ] It sends notifications to users about new features in the app.
+[ ] It controls the theme of the app.
+[VALIDATE_2]
+

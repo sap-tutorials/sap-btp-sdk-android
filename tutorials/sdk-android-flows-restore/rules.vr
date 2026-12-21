@@ -1,0 +1,44 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] The client code must explicitly call the restore flow to start an application restore.
+[ ] The restore flow does not notify any events.
+[ ] The function of the TIMEOUT_UNLOCK flow is the same as that of the restore flow.
+[ ] The restore flow may ask a user to change their passcode.
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] The type defined for the reset application flow is FlowType.RESET.
+[ ] A confirmation dialog is always displayed before the application is reset.
+[ ] You can add your own logic for an application reset.
+[ ] The reset flow will unregister the push token.
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] The type defined for the logout application flow is FlowType.LOGOUT.
+[ ] A confirmation dialog is always displayed before the application logout.
+[ ] You can add your own logic after application logout.
+[ ] The reset flow will unregister the push token.
+[VALIDATE_3]

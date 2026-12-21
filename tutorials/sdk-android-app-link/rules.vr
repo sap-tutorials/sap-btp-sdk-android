@@ -1,0 +1,27 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Do you need to install the App Link Asset Generator even after installing Android Studio?
+
+###Match
+@stored-in-ims
+[ ] Yes
+[ ] No
+[VALIDATE_2]
+
+[VALIDATE_7]
+###Rule
+single-choice
+
+###Question
+What is the path of the `assetlinks.json` file on Mobile Services?
+
+###Match
+@stored-in-ims
+[ ] `sapmobileservices.com/.well-known/asset.json`
+[ ] `sapmobileservices.com/assetlinks.json`
+[ ] `serverurl/.well-known/assetlinks.json`
+[ ] `serverurl/.well-known/apple-app-site-association`
+[VALIDATE_7]

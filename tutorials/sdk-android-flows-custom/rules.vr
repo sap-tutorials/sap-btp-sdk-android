@@ -1,0 +1,14 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] The customized flow must extend from the parent class "com.sap.cloud.mobile.flowv2.core.Flow".
+[ ] A customized flow cannot contain a pre-defined flow as sub-flow.
+[ ] A flow can contain both single flow steps and sub-flows
+[ ] A customized flow can control the navigation of its steps
+[VALIDATE_2]

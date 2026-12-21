@@ -1,0 +1,14 @@
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] Client code can provide its own logo image
+[ ] Client code can define its own color for UI elements
+[ ] The styles will take effect automatically after defining in the styles.xml file
+[ ] Client code cannot customize UI styles without using Flows component
+[VALIDATE_4]
