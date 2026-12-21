@@ -1,0 +1,29 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+What effect does the `masterPropertyName` have on the entity list screen?
+
+###Match
+@stored-in-ims
+[ ] It affects the sort order
+[ ] It hides the value
+[ ] It displays the selected value as the headline property of the ObjectCell
+[ ] The selected value is shown in purple
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which properties of the object cell were set in this section?
+
+###Match
+@stored-in-ims
+[ ] subHeadline
+[ ] icon
+[ ] footnote
+[ ] status
+[VALIDATE_2]

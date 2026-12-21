@@ -1,0 +1,29 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] The type defined for the "change passcode" flow is FlowType.CHANGEPASSCODE
+[ ] The "change passcode" flow does not include the "Enable Biometric" screen
+[ ] "forgot passcode" function is not allowed in the "change passcode" flow
+[ ] User can switch user ID in the "change passcode" flow
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] The type defined for the "forgot passcode" flow is FlowType.FORGOT_PASSCODE
+[ ] The "forgot passcode" flow includes the EULA screen
+[ ] User can switch user ID in the "forgot passcode" flow
+[ ] User can enable biometric in the "forgot passcode" flow
+[VALIDATE_2]

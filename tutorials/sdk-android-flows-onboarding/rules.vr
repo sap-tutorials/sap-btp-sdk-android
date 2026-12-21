@@ -1,0 +1,44 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are correct?
+
+###Match
+@stored-in-ims
+[ ] The EULA screen cannot be excluded from the onboarding process.
+[ ] The activation screen can be customized to only show the 'Discovery Service' method.
+[ ] The onboarding flow will display the corresponding authentication screen based on the application authentication type.
+[ ] Client code cannot customize the text on the screens of the onboarding flow.
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Which of the following callbacks are notified in onboarding process?
+
+###Match
+@stored-in-ims
+[ ] onEULAStatusChange
+[ ] onAppConfigRetrieved
+[ ] onOkHttpClientReady
+[ ] onClientPolicyRetrieved
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which of the following methods are provided in the FlowActionHandler?
+
+###Match
+@stored-in-ims
+[ ] validatePasscode
+[ ] validateBarcode
+[ ] onPasscodeUpdated
+[ ] onWebViewBackPressed
+[VALIDATE_3]

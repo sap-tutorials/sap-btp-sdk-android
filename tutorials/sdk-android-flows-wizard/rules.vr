@@ -1,0 +1,29 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which dependencies are required to use the Flows component?
+
+###Match
+@stored-in-ims
+[ ] group: 'com.sap.cloud.android', name: 'onboarding'
+[ ] group:'com.sap.cloud.android', name:'odata'
+[ ] group: 'com.sap.cloud.android', name: 'flowsv2'
+[ ] group: 'com.sap.cloud.android', name: 'offline-odata'
+[VALIDATE_1]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which screens are provided by the Flows component?
+
+###Match
+@stored-in-ims
+[ ] Welcome screen
+[ ] EULA screen
+[ ] QR scan screen
+[ ] Create passcode screen
+[VALIDATE_3]

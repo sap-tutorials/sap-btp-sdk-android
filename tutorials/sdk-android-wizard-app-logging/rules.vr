@@ -1,0 +1,14 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+If the application's log level is set to Info, which of the following would be logged?
+
+###Match
+@stored-in-ims
+[ ] LOGGER.debug("test");
+[ ] LOGGER.error("test");
+[ ] LOGGER.warn("test");
+[ ] LOGGER.path("test");
+[VALIDATE_2]

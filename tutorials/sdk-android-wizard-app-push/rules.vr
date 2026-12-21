@@ -1,0 +1,14 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+In the cockpit, which properties are needed to enable Android push messaging in the Push Notification tab?
+
+###Match
+@stored-in-ims
+[ ] Server Key
+[ ] Package SID
+[ ] Sender ID
+[ ] APNS Endpoint
+[VALIDATE_1]

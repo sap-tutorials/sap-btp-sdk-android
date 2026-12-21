@@ -1,0 +1,44 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+What kind of project does the wizard from SAP BTP SDK create?
+
+###Match
+@stored-in-ims
+[ ] SAP BTP SDK Assistant for iOS Project
+[ ] Android Studio Project
+[ ] SAP BTP Android project
+[ ] Import Project
+[VALIDATE_1]
+
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What file is required from Google Firebase to enable the project to receive push messages?
+
+###Match
+@stored-in-ims
+[ ] push.txt
+[ ] notifications.xml
+[ ] services-google-push.json
+[ ] google-services.json
+[VALIDATE_2]
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+What features does the generated app contain?
+
+###Match
+@stored-in-ims
+[ ] Authentication dialog
+[ ] Augmented reality
+[ ] Ability to read and write to the OData service
+[ ] Welcome and Passcode screens
+[VALIDATE_3]

@@ -1,0 +1,15 @@
+[VALIDATE_1]
+###Rule
+multiple-choice
+
+###Question
+Which functions are supported by Flows component for multi-user feature?
+
+###Match
+@stored-in-ims
+[ ] It handles multi-user onboarding process
+[ ] It handles user data management
+[ ] It supports biometric authentication
+[ ] It supports push notification to different users
+[ ] It supports application of NoAuth authentication type
+[VALIDATE_1]

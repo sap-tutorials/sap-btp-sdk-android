@@ -1,0 +1,74 @@
+[VALIDATE_2]
+###Rule
+multiple-choice
+
+###Question
+Based on the where statement, customers from which countries are shown on the map?
+
+###Match
+@stored-in-ims
+[ ] Germany
+[ ] Canada
+[ ] Mexico
+[ ] United States
+[VALIDATE_2]
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+What are some differences between the Google map activity and Fiori Google map activity?
+
+###Match
+@stored-in-ims
+[ ] Toolbar on the side
+[ ] Floating action button
+[ ] Search bar
+[ ] Drawable bottom panel
+[VALIDATE_4]
+
+
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+What is clustering?
+
+###Match
+@stored-in-ims
+[ ] Provides an optimal route between markers
+[ ] Groups markers that are near each other
+[ ] Zooms the map so all the markers on the map are visible
+[VALIDATE_6]
+
+[VALIDATE_7]
+###Rule
+multiple-choice
+
+###Question
+What type of annotations can you draw on the map?
+
+###Match
+@stored-in-ims
+[ ] Polygons
+[ ] Polylines
+[ ] Markers
+[ ] Points
+[VALIDATE_7]
+
+[VALIDATE_8]
+###Rule
+single-choice
+
+###Question
+What object is used to customize markers?
+
+###Match
+@stored-in-ims
+[ ] Marker
+[ ] FioriMarker
+[ ] FioriMarkerOptions
+[ ] MarkerOptions
+[VALIDATE_8]

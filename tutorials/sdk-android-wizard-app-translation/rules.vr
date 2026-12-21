@@ -1,0 +1,14 @@
+[VALIDATE_1]
+###Rule
+single-choice
+
+###Question
+How many languages does the wizard generated app provide support for?
+
+###Match
+@stored-in-ims
+[ ] English only
+[ ] English, Spanish, French, Chinese, German and 10 others
+[ ] English, Italian, Portuguese, Russian, Korean and 10 others
+[ ] English and Spanish only
+[VALIDATE_1]
